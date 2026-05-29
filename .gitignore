@@ -1,0 +1,18 @@
+# macOS
+.DS_Store
+
+# Audit output folders
+macos-access-check-*/
+audit-output/
+*-audit-output/
+
+# Logs and generated reports
+*.log
+summary.txt
+shareable_report.txt
+last.txt
+service_status.txt
+
+# Editors
+.vscode/
+.idea/
